@@ -1,0 +1,1 @@
+Screenshots for the dark-mode pull request: the mock scenes from tools/screenshots/mock.js (invented data), rendered in WebKit (Playwright 1.55) at 2x and scaled to 1x. *-dark.png and *-light.png are the branch; before-*-light.png is main at be55c41.
